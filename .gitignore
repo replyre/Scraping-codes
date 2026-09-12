@@ -1,0 +1,40 @@
+# ── scraped output — belongs in the private data repo, never here ────────────
+*.csv
+*.tsv
+*.log
+*_progress.json
+*_checkpoint.json
+out/
+output/
+data/
+datasets/
+
+# ── browser state — contains live session cookies ────────────────────────────
+browser_profile/
+*_profile/
+user_data/
+cookies.json
+storage_state.json
+
+# ── credentials ──────────────────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# ── python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ── editors / os ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

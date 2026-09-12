@@ -1,0 +1,48 @@
+# Scraping codes
+
+Scrapers, one folder each. Public repo — **code only, never data.**
+
+Anything a scraper produces (CSVs, logs, run checkpoints, browser profiles) is
+gitignored here and lives in the private data repo instead:
+
+> **Data → [replyre/Scraped-data](https://github.com/replyre/Scraped-data)** *(private)*
+
+Folder names match across the two repos, so `instagram-creators/` here maps to
+`instagram-creators/` there.
+
+---
+
+## Scrapers
+
+| Folder | What it collects | Data |
+|---|---|---|
+| [`instagram-creators/`](instagram-creators/) | Indian female Instagram creators with a contact address published in their bio — from search-engine snippets, no API, no paid proxy | [`instagram-creators/`](https://github.com/replyre/Scraped-data/tree/main/instagram-creators) |
+
+---
+
+## Adding a scraper
+
+One self-contained folder per target. Keep the shape consistent:
+
+```
+<target-name>/
+├── README.md          what it collects, how to run it, how it works, known traps
+├── requirements.txt
+├── <stage scripts>    e.g. discover.py, enrich.py
+└── debug/             one-off diagnostics worth keeping
+```
+
+Rules that keep this repo safe to leave public:
+
+1. **No output files.** No CSV, JSON results, logs, or checkpoints — the root
+   `.gitignore` blocks them, do not force-add past it.
+2. **No browser profiles.** They contain live session cookies. `browser_profile/`
+   is ignored; never commit one under another name either.
+3. **No real scraped values in docstrings or READMEs.** Example snippets get
+   `example.com` addresses and placeholder handles — a real creator's email in a
+   code comment is still a public leak.
+4. **No credentials.** Log in interactively into a local profile (see
+   `instagram-creators/login.py` for the pattern); never store a password or token.
+
+Push the corresponding dataset to the private repo under the same folder name, and
+link the two READMEs to each other.
