@@ -1,8 +1,18 @@
 # instagram-creators
 
-Finds **Instagram creators with an email or phone published in their bio** — built for
-Indian female creators in the 50k–600k follower band, but the targeting is all in
-`queries.py` and swaps out cleanly for another niche.
+Influencer-marketing research. Builds a shortlist of Instagram creators who **advertise
+a business email for brand collaborations**, so a small team can approach them directly
+instead of paying for an agency or a creator-marketplace subscription.
+
+It reads only what creators chose to publish for exactly this purpose: the "DM for paid
+collab" address in a public bio, plus the follower count, as they appear in ordinary
+search results. No private data, no scraping behind a login, no contact details that
+were not put up to be contacted through. See [Scope](#scope).
+
+Built for **Rakhi Sathi**, a personalised digital rakhi card — the people who send one
+are sisters, so the default query set targets Indian women creators in family,
+lifestyle and festive niches at 50k–600k followers. That is campaign fit, not the tool:
+the targeting lives entirely in `queries.py` and swaps out for another brief.
 
 No Instagram API, no paid proxy, no rate-limited account. ₹0 to run.
 
@@ -221,6 +231,23 @@ in the data repo.
 
 ## Scope
 
-Collects contact details creators **chose to publish** in a public bio for collab
-enquiries. Keep it that way: respect the delays, don't log in with an account you can't
-afford to lose, and personalise outreach rather than blasting the list.
+The output is a **business contact list for brand outreach** — the professional
+equivalent of collecting the "for enquiries" addresses off a directory of shops. Every
+address in it was published by the creator, on their own public profile, asking brands
+to get in touch.
+
+Keep it in that lane:
+
+- **Business bios only.** If a creator has not advertised a way to reach them for
+  collabs, they are not a lead. Don't chase people who didn't ask to be chased.
+- **Personalise every approach, and take no for an answer.** The list is for writing to
+  a few dozen people properly, not for a mail blast.
+- **Treat the output as confidential.** It holds other people's contact details — keep
+  it in the private data repo, don't resell or redistribute it.
+- **Be a polite client.** Keep the delays, honour the follower-band filters so you are
+  not spamming creators the brief doesn't fit, and don't run stage 2 on an account you
+  can't afford to lose.
+
+The `female_confidence` score exists because the campaign's audience is sisters; it is a
+rough regex over public bio wording, it is often wrong, and it is a sort key for
+relevance — never a judgement about anyone.

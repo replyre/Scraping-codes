@@ -16,7 +16,7 @@ Folder names match across the two repos, so `instagram-creators/` here maps to
 
 | Folder | What it collects | Data |
 |---|---|---|
-| [`instagram-creators/`](instagram-creators/) | Indian female Instagram creators with a contact address published in their bio — from search-engine snippets, no API, no paid proxy | [`instagram-creators/`](https://github.com/replyre/Scraped-data/tree/main/instagram-creators) |
+| [`instagram-creators/`](instagram-creators/) | Influencer-marketing research — builds a shortlist of creators who advertise a business email for brand collaborations, so a small team can pitch them directly instead of paying for an agency or a marketplace subscription. Built for the Rakhi Sathi campaign. | [`instagram-creators/`](https://github.com/replyre/Scraped-data/tree/main/instagram-creators) |
 
 ---
 
