@@ -17,6 +17,7 @@ Folder names match across the two repos, so `instagram-creators/` here maps to
 | Folder | What it collects | Data |
 |---|---|---|
 | [`instagram-creators/`](instagram-creators/) | Influencer-marketing research — builds a shortlist of creators who advertise a business email for brand collaborations, so a small team can pitch them directly instead of paying for an agency or a marketplace subscription. Built for the Rakhi Sathi campaign. | [`instagram-creators/`](https://github.com/replyre/Scraped-data/tree/main/instagram-creators) |
+| [`funded-startup-audit/`](funded-startup-audit/) | Agency lead generation — finds startups funded in the last 12 months and audits each one's live ad platforms, analytics, SEO and CRO from a real browser, then ranks them gap-first so the biggest spend-with-no-conversion-layer prospects come out on top. | [`funded-startup-audit/`](https://github.com/replyre/Scraped-data/tree/main/funded-startup-audit) |
 
 ---
 

@@ -1,0 +1,14 @@
+# All already installed globally on this machine (py -3). Nothing here costs money.
+playwright>=1.50
+beautifulsoup4>=4.12
+lxml>=5.0
+requests>=2.30
+
+# Optional: only used to write the .xlsx copy. Without it the CSV is still produced.
+openpyxl>=3.1
+
+# One-time browser setup (real Chrome is used automatically when installed):
+#   py -3 -m playwright install chromium
+#
+# NOTE: feedparser is deliberately NOT used — RSS is parsed with lxml, so the
+# pipeline adds no new dependency to what this machine already had.

@@ -1,6 +1,8 @@
 # ── scraped output — belongs in the private data repo, never here ────────────
 *.csv
 *.tsv
+*.xlsx
+*.xls
 *.log
 *_progress.json
 *_checkpoint.json
