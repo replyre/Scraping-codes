@@ -204,7 +204,7 @@ def extract_email(text: str) -> str:
     return _trim_email_tail(raw)
 
 
-# A WhatsApp link IS a phone number — 'wa.me/919825012345'. Creators publish
+# A WhatsApp link IS a phone number — 'wa.me/91XXXXXXXXXX'. Creators publish
 # these far more often than a bare number, so check for them first.
 _WA_RE = re.compile(
     r"(?:wa\.me|api\.whatsapp\.com/send\?phone=)/?(\+?\d{8,15})",

@@ -49,3 +49,30 @@ Rules that keep this repo safe to leave public:
 
 Push the corresponding dataset to the private repo under the same folder name, and
 link the two READMEs to each other.
+
+---
+
+## Responsible use
+
+These scrapers are shared for learning and for building your own lead-gen tooling.
+If you run them, you are responsible for how:
+
+- **Respect each site's terms of service and `robots.txt`.** Some targets (Google
+  Maps, JustDial, Instagram) restrict automated access. Check before you run, and
+  prefer an official API where one exists.
+- **Go slow.** Keep the built-in delays, run small batches, and never hammer a site.
+- **Only collect public business information,** and handle it under the data
+  protection rules that apply to you (e.g. India's DPDP Act, GDPR).
+- **Contact people responsibly.** Honour opt-outs and DND/anti-spam rules when you
+  reach out to anyone found this way.
+
+No warranty: see [LICENSE](LICENSE).
+
+## More coming
+
+New scrapers get added as they're built, one folder each. Ideas or requests?
+Open an issue.
+
+## License
+
+[MIT](LICENSE) © 2026 Rahul Gupta
