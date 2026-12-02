@@ -10,6 +10,10 @@ out/
 output/
 data/
 datasets/
+pdfs/
+*_log*.txt
+# input templates with placeholder rows only — never real scraped values
+!*.example.csv
 
 # ── browser state — contains live session cookies ────────────────────────────
 browser_profile/
